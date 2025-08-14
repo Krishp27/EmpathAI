@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Survey Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Stress and Mental Wellness Survey</h1>
+        
+        <form id="stress-form">
+            <div class="form-group">
+                <label for="name-input">Your Name:</label>
+                <input type="text" id="name-input" name="name" placeholder="Enter your name..." required>
+            </div>
+            
+            <div class="form-group">
+                <label for="email-input">Your Email Address:</label>
+                <input type="email" id="email-input" name="email" placeholder="Enter your email address..." required>
+            </div>
+            
+            <div class="form-group">
+                <label>Select the main cause of your stress:</label>
+                <div class="radio-group">
+                    <div class="radio-option">
+                        <input type="radio" id="academic-pressure" name="stress-cause" value="academic pressure" required>
+                        <label for="academic-pressure">Academic Pressure</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="conflict-others" name="stress-cause" value="conflict with others" required>
+                        <label for="conflict-others">Conflict with Others</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="not-good-enough" name="stress-cause" value="feeling like i'm not good enough" required>
+                        <label for="not-good-enough">Feeling like I'm not good enough</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="overwhelmed" name="stress-cause" value="overwhelmed" required>
+                        <label for="overwhelmed">Overwhelmed</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="family-issues" name="stress-cause" value="family issues or expectations" required>
+                        <label for="family-issues">Family Issues or Expectations</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="not-enough-sleep" name="stress-cause" value="not getting enough sleep" required>
+                        <label for="not-enough-sleep">Not Getting Enough Sleep</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="stress-other" name="stress-cause" value="other" required>
+                        <label for="stress-other">Other</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="form-group" id="other-group" style="display: none;">
+                <label for="other-stress">Please specify:</label>
+                <input type="text" id="other-stress" name="other-stress" placeholder="Describe your stress cause...">
+            </div>
+            
+            <div class="form-group">
+                <label>If signs of stress show up in your messages, how should others respond?</label>
+                <div class="radio-group">
+                    <div class="radio-option">
+                        <input type="radio" id="gently-ask" name="response-preference" value="gently_ask" required>
+                        <label for="gently-ask">Gently ask if I'm okay</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="wait-till-bring-up" name="response-preference" value="wait_till_bring_up" required>
+                        <label for="wait-till-bring-up">Wait till I bring it up</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="offer-suggestions" name="response-preference" value="offer_suggestions" required>
+                        <label for="offer-suggestions">Offer calming ideas or suggestions</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="reflect-supportive" name="response-preference" value="reflect_supportive" required>
+                        <label for="reflect-supportive">Reflect what they're noticing in a supportive way</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="response-other" name="response-preference" value="other" required>
+                        <label for="response-other">Other</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="form-group" id="response-other-group" style="display: none;">
+                <label for="other-response">Please specify:</label>
+                <input type="text" id="other-response" name="other-response" placeholder="Describe how others should respond...">
+            </div>
+            
+            <div class="form-group">
+                <label>When you're feeling stressed, what kind of tone feels most comforting?</label>
+                <div class="radio-group">
+                    <div class="radio-option">
+                        <input type="radio" id="calm-reassuring" name="tone-preference" value="calm_reassuring" required>
+                        <label for="calm-reassuring">Calm and reassuring</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="friendly-cheerful" name="tone-preference" value="friendly_cheerful" required>
+                        <label for="friendly-cheerful">Friendly and cheerful</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="professional-direct" name="tone-preference" value="professional_direct" required>
+                        <label for="professional-direct">Professional and direct</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="supportive-warm" name="tone-preference" value="supportive_warm" required>
+                        <label for="supportive-warm">Supportive and warm</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="tone-other" name="tone-preference" value="other" required>
+                        <label for="tone-other">Other</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="form-group" id="tone-other-group" style="display: none;">
+                <label for="other-tone">Please specify:</label>
+                <input type="text" id="other-tone" name="other-tone" placeholder="Describe your preferred tone...">
+            </div>
+            
+            <div class="form-group">
+                <label>How comfortable are you about opening up about emotional topics?</label>
+                <div class="scale-description">
+                    <span>0 = Not comfortable at all</span>
+                    <span>5 = Very comfortable</span>
+                </div>
+                <div class="radio-group scale-group">
+                    <div class="radio-option scale-option">
+                        <input type="radio" id="comfort-0" name="emotional-comfort" value="0" required>
+                        <label for="comfort-0">0 - Not comfortable at all</label>
+                    </div>
+                    <div class="radio-option scale-option">
+                        <input type="radio" id="comfort-1" name="emotional-comfort" value="1" required>
+                        <label for="comfort-1">1</label>
+                    </div>
+                    <div class="radio-option scale-option">
+                        <input type="radio" id="comfort-2" name="emotional-comfort" value="2" required>
+                        <label for="comfort-2">2</label>
+                    </div>
+                    <div class="radio-option scale-option">
+                        <input type="radio" id="comfort-3" name="emotional-comfort" value="3" required>
+                        <label for="comfort-3">3</label>
+                    </div>
+                    <div class="radio-option scale-option">
+                        <input type="radio" id="comfort-4" name="emotional-comfort" value="4" required>
+                        <label for="comfort-4">4</label>
+                    </div>
+                    <div class="radio-option scale-option">
+                        <input type="radio" id="comfort-5" name="emotional-comfort" value="5" required>
+                        <label for="comfort-5">5 - Very comfortable</label>
+                    </div>
+                </div>
+            </div>
+            
+            <button type="submit" class="submit-btn">Submit Survey</button>
+        </form>
+        
+        <div id="result" class="result"></div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
